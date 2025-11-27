@@ -455,6 +455,414 @@ See the "Docker swarm setup" note in the Homelab folder for a complete, real-wor
 
 This creates professional, readable technical documentation!
 
+---
+
+## Checklists and Interactive Tasks
+
+### Format for Checkbox Lists
+
+- Apple Notes supports native checkboxes
+- Use: ☐ for unchecked tasks
+- Use: ☑ or ✓ for checked/completed tasks
+
+**Example:**
+```
+☐ Unchecked task
+☑ Completed task
+✓ Alternative completed style
+```
+
+---
+
+## Nested and Hierarchical Lists
+
+### Multi-level List Structure
+
+```
+• Main point
+  ◦ Sub-point (indented with spaces)
+    ▪ Sub-sub-point (more spaces)
+```
+
+### Numbered with Sub-items
+
+```
+1. First main item
+   a. Sub-item a
+   b. Sub-item b
+2. Second main item
+```
+
+### Alternative Bullet Styles
+
+```
+• Main level (bullet)
+  ◦ Second level (circle)
+    ▪ Third level (small square)
+    - Fourth level (dash)
+```
+
+---
+
+## Tables and Tabular Data
+
+Since Apple Notes doesn't support HTML tables via MCP, use these alternatives:
+
+### Method 1 - ASCII-style table
+
+```
+Name          | Status      | Date
+────────────────────────────────────
+Project A     | Complete    | 2025-01-15
+Project B     | In Progress | 2025-01-20
+```
+
+**HTML:**
+```html
+<div>Name          | Status      | Date</div>
+<div>────────────────────────────────────<br></div>
+<div>Project A     | Complete    | 2025-01-15</div>
+<div>Project B     | In Progress | 2025-01-20</div>
+```
+
+### Method 2 - Structured bullet format
+
+```
+**Project A**
+• Status: Complete
+• Date: 2025-01-15
+• Owner: Team Lead
+
+**Project B**
+• Status: In Progress
+• Date: 2025-01-20
+• Owner: Developer
+```
+
+**HTML:**
+```html
+<div><b>Project A</b><br></div>
+<div>• Status: Complete</div>
+<div>• Date: 2025-01-15</div>
+<div>• Owner: Team Lead</div>
+<div><br></div>
+<div><b>Project B</b><br></div>
+<div>• Status: In Progress</div>
+<div>• Date: 2025-01-20</div>
+<div>• Owner: Developer</div>
+```
+
+---
+
+## Combined Text Styling
+
+### Mixing Formatting Styles
+
+Tags to combine:
+- **Bold + Italic:** `<b><i>text</i></b>`
+- **Bold + Underline:** `<b><u>text</u></b>`
+- **All three:** `<b><i><u>text</u></i></b>`
+- **Bold + Strikethrough:** `<b><s>text</s></b>`
+- **Italic + Strikethrough:** `<i><s>text</s></i>`
+
+### Usage examples
+
+```html
+<div>• <b><i>Important emphasis</i></b></div>
+<div>• <b><u>Critical point</u></b></div>
+<div>• <s>Deprecated or completed</s></div>
+<div>• <b><i><u>Maximum emphasis</u></i></b></div>
+```
+
+---
+
+## Blockquotes and Callout Boxes
+
+### Method 1 - Boxed Quote
+
+```html
+<div>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━<br></div>
+<div><i>"Quoted text or important callout goes here."</i><br></div>
+<div>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━<br></div>
+```
+
+### Method 2 - Emoji Callout
+
+```html
+<div>💬 <i>Note: This is an important callout message</i><br></div>
+```
+
+### Method 3 - Indented Quote
+
+```html
+<div>    <i>"This is an indented quotation that stands out</i><br></div>
+<div>    <i>from the regular text by its indentation."</i><br></div>
+```
+
+### Common Callout Patterns
+
+```html
+<div>⚠️ <i>Warning: Be careful with this action</i><br></div>
+<div>💡 <i>Tip: Here's a pro tip for better results</i><br></div>
+<div>✅ <i>Success: Operation completed successfully</i><br></div>
+<div>🚨 <i>Critical: Immediate attention required</i><br></div>
+<div>ℹ️ <i>Info: Additional context about this topic</i><br></div>
+```
+
+---
+
+## Definition Lists
+
+### Method 1 - Inline Definition
+
+```html
+<div><b>API:</b> Application Programming Interface - allows software to communicate</div>
+```
+
+### Method 2 - Stacked Definition
+
+```html
+<div><b>API</b><br></div>
+<div>Application Programming Interface - allows software to communicate with other software</div>
+```
+
+### Method 3 - Multi-term Glossary
+
+```html
+<div><b>Docker:</b><br></div>
+<div>Platform for developing, shipping, and running applications in containers</div>
+<div><br></div>
+<div><b>Kubernetes:</b><br></div>
+<div>Open-source container orchestration system for automating deployment and scaling</div>
+<div><br></div>
+<div><b>Prometheus:</b><br></div>
+<div>Monitoring system and time series database for metrics collection</div>
+```
+
+---
+
+## Step-by-Step with Sub-steps
+
+### Nested Numbered Instructions
+
+```html
+<div><b>1. Main Step Title</b><br></div>
+<div>   a. First sub-step</div>
+<div>   b. Second sub-step with details</div>
+<div>      i. Additional detail for sub-step b</div>
+<div>      ii. Another detail point</div>
+<div>   c. Third sub-step</div>
+<div><br></div>
+<div><b>2. Next Main Step</b><br></div>
+<div>   a. Sub-step under step 2</div>
+<div>   b. Another sub-step</div>
+```
+
+### Alternative Format
+
+```html
+<div><b>Step 1: Setup Environment</b><br></div>
+<div>• Install required software</div>
+<div>  ◦ Download installer</div>
+<div>  ◦ Run installation wizard</div>
+<div>  ◦ Verify installation</div>
+<div>• Configure settings</div>
+<div>  ◦ Set environment variables</div>
+<div>  ◦ Update config files</div>
+```
+
+---
+
+## Font Size Variations
+
+### Available Font Sizes
+
+- **Large Title (24px):** `<span style="font-size: 24px">Large Title</span>`
+- **Subtitle (18px):** `<span style="font-size: 18px">Subtitle Text</span>`
+- **Medium (14px):** `<span style="font-size: 14px">Medium Text</span>`
+- **Regular:** Normal text (default size)
+- **Small (12px):** `<span style="font-size: 12px">Small text</span>`
+- **Tiny (10px):** `<span style="font-size: 10px">Fine print</span>`
+
+### When to Use Each
+
+- **24px:** Main note title only
+- **18px:** Major section headers (alternative to bold)
+- **14px:** Emphasis within paragraphs
+- **12px:** Inline code references
+- **10px:** Metadata, footnotes, disclaimers
+
+---
+
+## Indentation Without Lists
+
+### Creating Indented Content
+
+```html
+<div>Main content at left margin</div>
+<div>    Indented detail (use 4 spaces)</div>
+<div>        More indented (8 spaces)</div>
+<div>            Deeply nested (12 spaces)</div>
+```
+
+### Practical Use
+
+```
+Main topic
+    Supporting detail
+    Another supporting point
+        Nested clarification
+        Additional context
+    Back to second level
+```
+
+### Indentation Guide
+
+- **No indent:** Main content
+- **4 spaces:** First level indent
+- **8 spaces:** Second level indent
+- **12+ spaces:** Third+ level indent
+
+---
+
+## Metadata Footer Pattern
+
+### Standard Metadata Section
+
+Place at end of note:
+
+```html
+<div>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━<br></div>
+<div><br></div>
+<div><i>Created: 2025-01-26</i><br></div>
+<div><i>Updated: 2025-01-26</i><br></div>
+<div><i>Tags: #homelab #docker #automation</i><br></div>
+<div><i>Version: 1.0</i><br></div>
+<div><i>Author: Your Name</i><br></div>
+<div><i>Source: URL or reference</i><br></div>
+```
+
+### Variations
+
+**Minimal:**
+```html
+<div><i>Created: 2025-01-26 | Updated: 2025-01-26</i><br></div>
+```
+
+**With Status:**
+```html
+<div><i>Status: Draft | Version: 0.9 | Last Review: 2025-01-26</i><br></div>
+```
+
+---
+
+## Status Indicators and Markers
+
+### Visual Status Markers
+
+#### Task Status
+- ✅ Complete
+- ⏳ In Progress
+- ⏸️ Paused
+- ❌ Cancelled
+- 🔄 Recurring
+- 📅 Scheduled
+- 🕐 Pending
+- ⚠️ Blocked
+
+#### Priority Indicators
+- 🔴 High Priority / Urgent
+- 🟡 Medium Priority
+- 🟢 Low Priority
+- ⭐ Important
+- 🚨 Critical
+
+#### Progress Indicators
+- ▪️▪️▪️▫️▫️ 60% Complete
+- ●●●○○ 3 of 5 done
+- [████████░░] 80%
+
+#### Category Markers
+- 📝 Documentation
+- 🐛 Bug
+- ✨ Feature
+- 🔧 Maintenance
+- 🔒 Security
+- ⚡ Performance
+
+### Usage Example
+
+```html
+<div><b>Project Tasks</b><br></div>
+<div><br></div>
+<div>✅ Setup development environment</div>
+<div>⏳ Implement user authentication</div>
+<div>📅 Schedule deployment (Jan 30)</div>
+<div>❌ Legacy feature (cancelled)</div>
+```
+
+---
+
+## Multi-Paragraph Sections
+
+### Best Practice for Long Content
+
+When writing longer content with multiple paragraphs:
+
+```html
+<div>First paragraph of content here with complete thoughts and ideas.</div>
+<div><br></div>
+<div>Second paragraph separated by blank line. This maintains readability and clear separation between ideas.</div>
+<div><br></div>
+<div>Third paragraph continues the discussion with new points or elaborates on previous concepts.</div>
+```
+
+### Structure
+
+```
+div - First paragraph text - /div
+div - br - /div
+div - Second paragraph text - /div
+div - br - /div
+div - Third paragraph text - /div
+```
+
+### Tips
+
+- Use blank lines between paragraphs
+- Keep paragraphs focused on single ideas
+- Don't exceed 4-5 sentences per paragraph
+- Use headers to break up very long sections
+
+---
+
+## Visual Organization Tips
+
+### Creating Scannable Notes
+
+1. Use emojis consistently for section types
+2. Maintain consistent indentation levels
+3. Add visual separators between major sections
+4. Group related information together
+5. Use bold for key terms and concepts
+6. Keep similar formatting for similar content types
+
+### Hierarchy Example
+
+```html
+<div><b><span style="font-size: 24px">Note Title</span></b><br></div>
+<div><br></div>
+<div><b>🎯</b><b> Major Section</b><br></div>
+<div>Content about this major section</div>
+<div><br></div>
+<div><b>Subsection Title</b><br></div>
+<div>• Detail point 1</div>
+<div>• Detail point 2</div>
+<div><br></div>
+<div>Regular paragraph with explanation and context</div>
+```
+
+---
 
 ## Troubleshooting
 
@@ -567,5 +975,6 @@ This creates professional, readable technical documentation!
 
 ---
 
-*Created: November 2025*  
+*Created: November 2025*
+*Updated: 2025-11-26*
 *For use with Apple Notes MCP Server*
